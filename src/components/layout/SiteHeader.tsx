@@ -34,17 +34,17 @@ export function SiteHeader() {
   return (
     <header
       className={`no-print sticky top-0 z-40 transition-all duration-300 ${
-        scrolled ? "border-b border-navy-100 bg-white/85 shadow-sm backdrop-blur-md" : "bg-white/60 backdrop-blur"
+        scrolled ? "border-b border-plum-100 bg-white/85 shadow-sm backdrop-blur-md" : "bg-white/60 backdrop-blur"
       }`}
     >
       <nav className="container-page flex h-16 items-center justify-between gap-4" aria-label="เมนูหลัก">
         <Link href="/" className="group flex items-center gap-2.5">
-          <span className="grid h-9 w-9 place-items-center rounded-xl bg-navy-800 text-gold-400 transition group-hover:bg-navy-700">
+          <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-plum-500 to-plum-900 text-accent-300 shadow-md shadow-plum-500/30 transition group-hover:brightness-110">
             <GraduationCap className="h-5 w-5" aria-hidden />
           </span>
           <span className="leading-tight">
-            <span className="block text-sm font-semibold text-navy-900">Requirements Interview</span>
-            <span className="block text-[11px] text-navy-500">ระบบบันทึกการสังเกตการสอน</span>
+            <span className="block text-sm font-semibold text-plum-900">Requirements Interview</span>
+            <span className="block text-[11px] text-plum-500">ระบบบันทึกการสังเกตการสอน</span>
           </span>
         </Link>
 
@@ -55,13 +55,13 @@ export function SiteHeader() {
                 href={l.href}
                 aria-current={isActive(l.href) ? "page" : undefined}
                 className={`relative rounded-full px-3.5 py-2 text-sm transition ${
-                  isActive(l.href) ? "text-navy-900" : "text-navy-500 hover:text-navy-900"
+                  isActive(l.href) ? "text-plum-900" : "text-plum-500 hover:text-plum-900"
                 }`}
               >
                 {isActive(l.href) && (
                   <motion.span
                     layoutId="nav-pill"
-                    className="absolute inset-0 -z-10 rounded-full bg-sky-soft ring-1 ring-navy-100"
+                    className="absolute inset-0 -z-10 rounded-full bg-lavender ring-1 ring-plum-100"
                     transition={{ type: "spring", stiffness: 380, damping: 32 }}
                   />
                 )}
@@ -83,7 +83,7 @@ export function SiteHeader() {
           </button>
           <button
             type="button"
-            className="grid h-10 w-10 place-items-center rounded-xl border border-navy-100 text-navy-800 lg:hidden"
+            className="grid h-10 w-10 place-items-center rounded-xl border border-plum-100 text-plum-800 lg:hidden"
             onClick={() => setOpen((o) => !o)}
             aria-expanded={open}
             aria-controls="mobile-nav"
@@ -101,7 +101,7 @@ export function SiteHeader() {
             initial={{ height: 0, opacity: 0 }}
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
-            className="overflow-hidden border-t border-navy-100 bg-white lg:hidden"
+            className="overflow-hidden border-t border-plum-100 bg-white lg:hidden"
           >
             <ul className="container-page grid gap-1 py-3">
               {links.map((l) => (
@@ -109,7 +109,7 @@ export function SiteHeader() {
                   <Link
                     href={l.href}
                     className={`block rounded-xl px-4 py-3 text-base ${
-                      isActive(l.href) ? "bg-sky-soft font-medium text-navy-900" : "text-navy-600"
+                      isActive(l.href) ? "bg-lavender font-medium text-plum-900" : "text-plum-600"
                     }`}
                   >
                     {l.label}
@@ -120,7 +120,7 @@ export function SiteHeader() {
                 <button
                   type="button"
                   onClick={() => window.print()}
-                  className="flex w-full items-center gap-2 rounded-xl px-4 py-3 text-left text-base text-navy-600"
+                  className="flex w-full items-center gap-2 rounded-xl px-4 py-3 text-left text-base text-plum-600"
                 >
                   <Printer className="h-4 w-4" /> Print / Export PDF
                 </button>

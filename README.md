@@ -3,7 +3,7 @@
 เว็บไซต์นำเสนอผลการสัมภาษณ์เก็บรวบรวมความต้องการ (Requirements Interview) ของ **ระบบบันทึกการสังเกตการสอน (Teaching Observation Management System)** ภาควิชาคอมพิวเตอร์ศึกษา
 
 > เนื้อหาทั้งหมดอ้างอิงจากเอกสาร **Requirements Interview.pdf** เท่านั้น
-> ข้อมูลที่เอกสารไม่ได้ระบุจะแสดงเป็น “รอยืนยันข้อมูลเพิ่มเติม” และข้อสมมติของทีมแสดงแยกจากข้อเท็จจริงด้วยป้ายสัญลักษณ์
+> ข้อสมมติและการสังเคราะห์ของทีมแสดงแยกจากข้อเท็จจริงด้วยป้ายสัญลักษณ์
 
 ## หน้าในเว็บไซต์
 
@@ -15,6 +15,8 @@
 | `/comparison` | ตารางเปรียบเทียบ 7 หัวข้อ, ประเด็นที่ตรงกัน, ประเด็นที่ต้องยืนยันข้ามการสัมภาษณ์ |
 | `/requirements` | รวม Candidate FR / NFR / ข้อสมมติ / คำถามค้างคา พร้อมตัวกรองตามแหล่งที่มา |
 | `/gallery` | ภาพประกอบพร้อม Lightbox (ลูกศรซ้าย-ขวา, Esc) |
+
+ธีม: โทนม่วงไล่เข้ม (โทเคนสี `plum-*`, `accent-*`, `lavender` และ utility `bg-brand`, `bg-brand-soft`, `text-gradient` ใน `src/app/globals.css`)
 
 ฟีเจอร์: Navigation bar + เมนูมือถือ, Sidebar สารบัญแบบ scroll-spy, Timeline, Animation เมื่อเลื่อนหน้า (รองรับ reduced-motion), ปุ่ม Back to Top, Smooth scrolling, Loading animation, ปุ่ม Print / Export PDF (มี print stylesheet สำหรับ A4), Responsive ทุกขนาดหน้าจอ
 
@@ -46,7 +48,6 @@ src/
 ### การแก้ไขเนื้อหา
 
 แก้ไขไฟล์ใน `src/data/` ได้โดยไม่ต้องแตะ component
-- รายการที่ยังรอยืนยันให้ใส่ `status: "pending"` → แสดงป้าย “รอยืนยันข้อมูลเพิ่มเติม”
 - รายการที่ทีมสังเคราะห์เองให้ใส่ `status: "synthesis"`
 - ข้อสมมติอยู่ใน `synthesis.assumptions` จะแสดงแยกเป็นป้าย “ข้อสมมติ” เสมอ
 

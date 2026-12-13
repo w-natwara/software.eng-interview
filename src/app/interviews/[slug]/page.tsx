@@ -42,19 +42,19 @@ export default async function InterviewPage({ params }: { params: Promise<{ slug
   return (
     <div className="pb-8">
       {/* header band */}
-      <section className="bg-gradient-to-b from-sky-soft to-white">
+      <section className="bg-brand-soft">
         <div className="container-page pt-8 pb-12">
-          <nav aria-label="breadcrumb" className="no-print flex items-center gap-1.5 text-sm text-navy-500">
-            <Link href="/" className="hover:text-navy-800">ภาพรวม</Link>
+          <nav aria-label="breadcrumb" className="no-print flex items-center gap-1.5 text-sm text-plum-500">
+            <Link href="/" className="hover:text-plum-800">ภาพรวม</Link>
             <ChevronRight className="h-3.5 w-3.5" aria-hidden />
-            <span className="text-navy-800">{iv.id}</span>
+            <span className="text-plum-800">{iv.id}</span>
           </nav>
           <div className="mt-6 flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="eyebrow">
-                <span className="h-px w-6 bg-gold-500" aria-hidden /> Requirements Interview · {iv.id}
+                <span className="h-px w-6 bg-accent-500" aria-hidden /> Requirements Interview · {iv.id}
               </p>
-              <p className="mt-2 text-2xl font-semibold text-navy-900 sm:text-3xl">{iv.shortTitle}</p>
+              <p className="mt-2 text-2xl font-semibold text-plum-900 sm:text-3xl">{iv.shortTitle}</p>
             </div>
             <PrintButton className="btn-ghost" />
           </div>
@@ -89,7 +89,7 @@ export default async function InterviewPage({ params }: { params: Promise<{ slug
             <SectionHeading
               eyebrow="Part 2 · Structured Notes"
               title="บันทึกข้อมูลตามโครงสร้าง 5 ระยะ"
-              description="สรุปคำตอบและข้อเท็จจริงจากผู้ใช้ (As-Is Facts) พร้อมเอกสาร/หลักฐานอ้างอิงที่ขอดู (Artifacts)"
+              description="สรุปคำตอบและข้อเท็จจริงจากผู้ใช้ (As-Is Facts) แบ่งตาม 5 ระยะ"
             />
             <div className="mt-6">
               <Legend compact />
@@ -114,19 +114,19 @@ export default async function InterviewPage({ params }: { params: Promise<{ slug
 
 
           <nav aria-label="การสัมภาษณ์อื่น" className="no-print grid gap-4 sm:grid-cols-2">
-            <Link href="/" className="card card-hover flex items-center gap-3 p-5 text-navy-700">
-              <ArrowLeft className="h-5 w-5 text-gold-500" />
+            <Link href="/" className="card card-hover flex items-center gap-3 p-5 text-plum-700">
+              <ArrowLeft className="h-5 w-5 text-accent-500" />
               <span>
-                <span className="block text-xs text-navy-500">กลับไปที่</span>
+                <span className="block text-xs text-plum-500">กลับไปที่</span>
                 ภาพรวมโครงการ
               </span>
             </Link>
-            <Link href={`/interviews/${other.slug}`} className="card card-hover flex items-center justify-end gap-3 p-5 text-right text-navy-700">
+            <Link href={`/interviews/${other.slug}`} className="card card-hover flex items-center justify-end gap-3 p-5 text-right text-plum-700">
               <span>
-                <span className="block text-xs text-navy-500">ถัดไป · {other.id}</span>
+                <span className="block text-xs text-plum-500">ถัดไป · {other.id}</span>
                 {other.shortTitle}
               </span>
-              <ArrowRight className="h-5 w-5 text-gold-500" />
+              <ArrowRight className="h-5 w-5 text-accent-500" />
             </Link>
           </nav>
         </div>

@@ -51,7 +51,7 @@ export function Gallery({ photos, variant = "grid", priority = false, sizes }: G
             <button
               type="button"
               onClick={() => setIndex(i)}
-              className="relative block w-full overflow-hidden rounded-2xl bg-navy-50 ring-1 ring-navy-100 transition hover:ring-navy-300"
+              className="relative block w-full overflow-hidden rounded-2xl bg-plum-50 ring-1 ring-plum-100 transition hover:ring-plum-300"
               style={{ aspectRatio: `${p.width} / ${p.height}` }}
               aria-label={`ขยายภาพ: ${p.alt}`}
             >
@@ -63,21 +63,21 @@ export function Gallery({ photos, variant = "grid", priority = false, sizes }: G
                 sizes={sizes ?? (variant === "grid" ? "(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" : "(min-width:1024px) 50vw, 100vw")}
                 className="object-contain transition duration-500 group-hover:scale-[1.03]"
               />
-              <span className="no-print absolute inset-0 flex items-end justify-end bg-gradient-to-t from-navy-950/40 via-transparent to-transparent p-3 opacity-0 transition group-hover:opacity-100">
-                <span className="flex items-center gap-1 rounded-full bg-white/90 px-3 py-1 text-xs font-medium text-navy-800">
+              <span className="no-print absolute inset-0 flex items-end justify-end bg-gradient-to-t from-plum-950/40 via-transparent to-transparent p-3 opacity-0 transition group-hover:opacity-100">
+                <span className="flex items-center gap-1 rounded-full bg-white/90 px-3 py-1 text-xs font-medium text-plum-800">
                   <ZoomIn className="h-3.5 w-3.5" /> คลิกเพื่อขยาย
                 </span>
               </span>
               {p.tag && (
-                <span className="absolute top-3 left-3 rounded-full bg-navy-900/85 px-3 py-1 text-xs font-medium text-white backdrop-blur">
+                <span className="absolute top-3 left-3 rounded-full bg-plum-900/85 px-3 py-1 text-xs font-medium text-white backdrop-blur">
                   {p.tag}
                 </span>
               )}
             </button>
-            <figcaption className="mt-3 flex items-start justify-between gap-3 text-sm leading-relaxed text-navy-600">
+            <figcaption className="mt-3 flex items-start justify-between gap-3 text-sm leading-relaxed text-plum-600">
               <span>{p.caption}</span>
               {p.href && (
-                <Link href={p.href} className="no-print inline-flex shrink-0 items-center gap-1 text-navy-700 hover:text-gold-600">
+                <Link href={p.href} className="no-print inline-flex shrink-0 items-center gap-1 text-plum-700 hover:text-accent-600">
                   ดูรายละเอียด <ExternalLink className="h-3.5 w-3.5" />
                 </Link>
               )}
@@ -89,7 +89,7 @@ export function Gallery({ photos, variant = "grid", priority = false, sizes }: G
       <AnimatePresence>
         {current && (
           <motion.div
-            className="no-print fixed inset-0 z-[90] flex flex-col bg-navy-950/95 backdrop-blur-sm"
+            className="no-print fixed inset-0 z-[90] flex flex-col bg-plum-950/95 backdrop-blur-sm"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -99,7 +99,7 @@ export function Gallery({ photos, variant = "grid", priority = false, sizes }: G
             onClick={close}
           >
             <div className="flex items-center justify-between px-4 py-3 text-white sm:px-6">
-              <span className="text-sm text-navy-200">
+              <span className="text-sm text-plum-200">
                 {index! + 1} / {photos.length}
               </span>
               <button
@@ -149,7 +149,7 @@ export function Gallery({ photos, variant = "grid", priority = false, sizes }: G
                 </>
               )}
             </div>
-            <p className="px-6 py-4 text-center text-sm text-navy-100" onClick={(e) => e.stopPropagation()}>
+            <p className="px-6 py-4 text-center text-sm text-plum-100" onClick={(e) => e.stopPropagation()}>
               {current.caption}
             </p>
           </motion.div>

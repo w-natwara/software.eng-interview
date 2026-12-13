@@ -11,11 +11,10 @@ export type IconKey =
   | "alert"
   | "shield";
 
-/** A bullet that is either a confirmed fact or explicitly still pending. */
+/** A bullet: a fact from the interview, or the team's synthesis. */
 export interface NoteItem {
   text: string;
-  /** "pending" = the document states this is not yet known / must be confirmed. */
-  status?: "fact" | "pending" | "synthesis";
+  status?: "fact" | "synthesis";
 }
 
 export interface NoteGroup {
@@ -28,7 +27,6 @@ export interface NoteGroup {
 export interface TimelineStep {
   title: string;
   detail?: string;
-  pending?: string;
 }
 
 export interface TimelineFlow {
@@ -48,10 +46,6 @@ export interface Phase {
   summary: string;
   groups: NoteGroup[];
   flows?: TimelineFlow[];
-  artifacts: {
-    available?: string[];
-    request: string[];
-  };
 }
 
 export interface CodedItem {
@@ -77,7 +71,8 @@ export interface Interview {
   dateTh: string;
   dateRaw: string;
   time: string;
-  place: { value: string; note?: string; pending?: boolean };
+  /** Omitted when the source document does not state a place / channel. */
+  place?: { value: string; note?: string };
   team: { name: string; role: string }[];
   objectives: string[];
   focus: string;

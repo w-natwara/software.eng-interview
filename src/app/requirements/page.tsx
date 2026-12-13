@@ -11,14 +11,14 @@ export const metadata: Metadata = { title: "ความต้องการข
 export default function RequirementsPage() {
   return (
     <div>
-      <section className="bg-gradient-to-b from-sky-soft to-white">
+      <section className="bg-brand-soft">
         <div className="container-page py-14">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <SectionHeading
               eyebrow="Candidate Requirements"
               title={
                 <span className="flex items-center gap-3">
-                  <ClipboardCheck className="h-8 w-8 text-gold-500" aria-hidden /> แนวทางและความต้องการในการพัฒนาระบบ
+                  <ClipboardCheck className="h-8 w-8 text-accent-500" aria-hidden /> แนวทางและความต้องการในการพัฒนาระบบ
                 </span>
               }
               description="รวมข้อกำหนดเบื้องต้น ข้อสมมติ และคำถามค้างคาจากทั้งสองการสัมภาษณ์ ทุกรายการเป็นผลการสังเคราะห์ของทีมผู้สัมภาษณ์ที่ต้องนำไปตรวจสอบและยืนยันกับผู้เกี่ยวข้องอีกครั้ง"

@@ -39,7 +39,7 @@ export function TableOfContents({ items }: { items: TocItem[] }) {
                 <a
                   href={`#${i.id}`}
                   className={`block whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm ring-1 ${
-                    active === i.id ? "bg-navy-800 text-white ring-navy-800" : "bg-white text-navy-600 ring-navy-100"
+                    active === i.id ? "bg-plum-800 text-white ring-plum-800" : "bg-white text-plum-600 ring-plum-100"
                   }`}
                 >
                   {i.label}
@@ -51,18 +51,18 @@ export function TableOfContents({ items }: { items: TocItem[] }) {
 
       {/* desktop */}
       <nav aria-label="สารบัญ" className="no-print sticky top-24 hidden lg:block">
-        <p className="flex items-center gap-2 text-xs font-semibold tracking-[0.16em] text-navy-500 uppercase">
+        <p className="flex items-center gap-2 text-xs font-semibold tracking-[0.16em] text-plum-500 uppercase">
           <List className="h-3.5 w-3.5" aria-hidden /> สารบัญ
         </p>
-        <ul className="mt-4 space-y-0.5 border-l border-navy-100">
+        <ul className="mt-4 space-y-0.5 border-l border-plum-100">
           {items.map((i) => (
             <li key={i.id}>
               <a
                 href={`#${i.id}`}
                 className={`-ml-px block border-l-2 py-1.5 text-sm transition ${i.level === 2 ? "pl-7" : "pl-4"} ${
                   active === i.id
-                    ? "border-gold-500 font-medium text-navy-900"
-                    : "border-transparent text-navy-500 hover:border-navy-300 hover:text-navy-800"
+                    ? "border-accent-500 font-medium text-plum-900"
+                    : "border-transparent text-plum-500 hover:border-plum-300 hover:text-plum-800"
                 }`}
               >
                 {i.label}

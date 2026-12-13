@@ -13,7 +13,7 @@ export default function GalleryPage() {
         eyebrow="Gallery"
         title={
           <span className="flex items-center gap-3">
-            <Images className="h-8 w-8 text-gold-500" aria-hidden /> ภาพประกอบโครงการ
+            <Images className="h-8 w-8 text-accent-500" aria-hidden /> ภาพประกอบโครงการ
           </span>
         }
         description="ภาพต้นฉบับจากการลงพื้นที่และการสัมภาษณ์ คลิกที่ภาพเพื่อขยาย (ใช้ปุ่มลูกศรเพื่อเลื่อนภาพ และ Esc เพื่อปิด)"

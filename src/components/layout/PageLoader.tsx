@@ -15,7 +15,7 @@ export function PageLoader() {
     <AnimatePresence>
       {show && (
         <motion.div
-          className="no-print fixed inset-0 z-[100] grid place-items-center bg-navy-950"
+          className="no-print fixed inset-0 z-[100] grid place-items-center bg-brand"
           initial={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.45 }}
@@ -23,7 +23,7 @@ export function PageLoader() {
         >
           <div className="flex flex-col items-center gap-5">
             <motion.div
-              className="grid h-16 w-16 place-items-center rounded-2xl bg-navy-800 text-gold-400 ring-1 ring-white/10"
+              className="grid h-16 w-16 place-items-center rounded-2xl bg-plum-800 text-accent-400 ring-1 ring-white/10"
               animate={{ scale: [1, 1.06, 1] }}
               transition={{ duration: 1.2, repeat: Infinity }}
             >
@@ -31,13 +31,13 @@ export function PageLoader() {
             </motion.div>
             <div className="h-1 w-40 overflow-hidden rounded-full bg-white/10">
               <motion.div
-                className="h-full w-1/2 rounded-full bg-gold-500"
+                className="h-full w-1/2 rounded-full bg-accent-500"
                 initial={{ x: "-100%" }}
                 animate={{ x: "200%" }}
                 transition={{ duration: 1, repeat: Infinity, ease: "easeInOut" }}
               />
             </div>
-            <p className="text-sm text-navy-300">Requirements Interview</p>
+            <p className="text-sm text-plum-300">Requirements Interview</p>
           </div>
         </motion.div>
       )}

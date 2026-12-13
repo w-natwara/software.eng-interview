@@ -18,9 +18,9 @@ export const phaseIcons: Record<IconKey, LucideIcon> = {
 
 /** Accent colors per phase (bg, text, ring). */
 export const phaseAccent: Record<IconKey, string> = {
-  users: "bg-sky-soft text-navy-700 ring-navy-100",
-  workflow: "bg-navy-50 text-navy-700 ring-navy-100",
-  database: "bg-[#eef6ff] text-[#1f5fa8] ring-[#d6e8fb]",
+  users: "bg-lavender text-plum-700 ring-plum-100",
+  workflow: "bg-plum-50 text-plum-700 ring-plum-100",
+  database: "bg-[#eef0ff] text-[#4338ca] ring-[#dcdcfb]",
   alert: "bg-[#fff5e6] text-[#b45309] ring-[#fde3b8]",
-  shield: "bg-[#fbf6e6] text-gold-600 ring-gold-300/60",
+  shield: "bg-[#fdf2ff] text-accent-600 ring-accent-300/60",
 };

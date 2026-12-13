@@ -30,7 +30,7 @@ export function RequirementsExplorer({ interviews }: { interviews: Interview[] }
 
   return (
     <div>
-      <div className="no-print sticky top-16 z-20 -mx-5 flex flex-col gap-3 border-b border-navy-100 bg-white/90 px-5 py-4 backdrop-blur sm:flex-row sm:items-center sm:justify-between">
+      <div className="no-print sticky top-16 z-20 -mx-5 flex flex-col gap-3 border-b border-plum-100 bg-white/90 px-5 py-4 backdrop-blur sm:flex-row sm:items-center sm:justify-between">
         <div className="flex gap-1 overflow-x-auto" role="tablist" aria-label="ประเภท">
           {kinds.map((k) => (
             <button
@@ -40,14 +40,14 @@ export function RequirementsExplorer({ interviews }: { interviews: Interview[] }
               aria-selected={kind === k.key}
               onClick={() => setKind(k.key)}
               className={`flex shrink-0 items-center gap-2 rounded-full px-4 py-2 text-sm transition ${
-                kind === k.key ? "bg-navy-800 text-white" : "text-navy-600 hover:bg-navy-50"
+                kind === k.key ? "bg-plum-800 text-white" : "text-plum-600 hover:bg-plum-50"
               }`}
             >
               <k.Icon className="h-4 w-4" aria-hidden /> {k.label}
             </button>
           ))}
         </div>
-        <div className="flex gap-1 rounded-full bg-navy-50 p-1" role="group" aria-label="แหล่งที่มา">
+        <div className="flex gap-1 rounded-full bg-plum-50 p-1" role="group" aria-label="แหล่งที่มา">
           {(["all", "INT-001", "INT-002"] as Source[]).map((s) => (
             <button
               key={s}
@@ -55,7 +55,7 @@ export function RequirementsExplorer({ interviews }: { interviews: Interview[] }
               aria-pressed={source === s}
               onClick={() => setSource(s)}
               className={`rounded-full px-3.5 py-1.5 text-xs font-medium transition ${
-                source === s ? "bg-white text-navy-900 shadow-sm" : "text-navy-500 hover:text-navy-800"
+                source === s ? "bg-white text-plum-900 shadow-sm" : "text-plum-500 hover:text-plum-800"
               }`}
             >
               {s === "all" ? "ทั้งหมด" : s}
@@ -64,8 +64,8 @@ export function RequirementsExplorer({ interviews }: { interviews: Interview[] }
         </div>
       </div>
 
-      <p className="mt-6 text-sm text-navy-600">
-        <span className="font-semibold text-navy-900">{rows.length} รายการ</span> · {current.note}
+      <p className="mt-6 text-sm text-plum-600">
+        <span className="font-semibold text-plum-900">{rows.length} รายการ</span> · {current.note}
       </p>
 
       <motion.ul layout className="mt-5 grid gap-4 md:grid-cols-2">
@@ -78,22 +78,22 @@ export function RequirementsExplorer({ interviews }: { interviews: Interview[] }
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.98 }}
               transition={{ duration: 0.25 }}
-              className={`card card-hover avoid-break p-5 ${kind === "assumptions" ? "border-dashed border-violet-200" : ""}`}
+              className={`card card-hover avoid-break p-5 ${kind === "assumptions" ? "border-dashed border-teal-200" : ""}`}
             >
               <div className="flex flex-wrap items-center gap-2">
                 <span
                   className={`rounded-md px-2 py-0.5 text-xs font-semibold ${
-                    r.src === "INT-001" ? "bg-navy-800 text-white" : "bg-gold-500 text-navy-950"
+                    r.src === "INT-001" ? "bg-plum-800 text-white" : "bg-accent-500 text-plum-950"
                   }`}
                 >
                   {r.src}
                 </span>
-                <span className="rounded-md bg-navy-50 px-2 py-0.5 text-xs font-semibold text-navy-700">{r.code}</span>
-                {r.label && kind === "nfr" && <span className="text-xs font-medium text-gold-600">{r.label}</span>}
+                <span className="rounded-md bg-plum-50 px-2 py-0.5 text-xs font-semibold text-plum-700">{r.code}</span>
+                {r.label && kind === "nfr" && <span className="text-xs font-medium text-accent-600">{r.label}</span>}
               </div>
-              <p className="mt-3 text-[15px] leading-relaxed text-navy-800">{r.text}</p>
+              <p className="mt-3 text-[15px] leading-relaxed text-plum-800">{r.text}</p>
               {r.label && kind === "assumptions" && (
-                <p className="mt-2 text-sm text-violet-700">วิธียืนยัน: {r.label}</p>
+                <p className="mt-2 text-sm text-teal-700">วิธียืนยัน: {r.label}</p>
               )}
             </motion.li>
           ))}
